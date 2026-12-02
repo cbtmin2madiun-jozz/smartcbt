@@ -818,11 +818,15 @@
     &copy; <span id="footer-year">2026</span> <b>SmartCBT Exam Portal</b> &mdash; Madrasah & Kemenag Enterprise Assessment System.
   </footer>
 
-<!-- Konfigurasi URL Web App Google Apps Script (GAS_URL) -->
-<script>
-  window.GAS_URL = 'https://script.google.com/macros/s/AKfycbyX70WKREwVcSzMaDcEhoHl71R3MftDBds3dME6Ht9pBA74yW338Ug0E5816qrfRp9HgQ/exec';
-</script>
-
+  <!-- ========================================================================= -->
+  <!-- KONFIGURASI URL WEB APP GOOGLE APPS SCRIPT (GAS_URL)                      -->
+  <!-- Tempelkan URL Web App (/exec) hasil Deploy GAS Anda pada variabel GAS_URL -->
+  <!-- ========================================================================= -->
+  <script>
+    const GAS_URL = 'https://script.google.com/macros/s/AKfycbx4ad565VvjG-rT31Hi5d_bJglTUy8X_8wp0fNO45VM0BUZ64FQeQdj3fViYd0eNij_/exec'; // Contoh: 'https://script.google.com/macros/s/AKfycb.../exec'
+    window.GAS_URL = GAS_URL;
+  </script>
   <?!= include('javascript'); ?>
+
 </body>
 </html>
